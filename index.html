@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curriculum Vitae de Carina Marisol Cerdan - Técnico Superior Preceptor">
+    <meta name="author" content="Carina Marisol Cerdan">
+    <meta name="keywords" content="curriculum vitae, CV, Preceptor, Posadas, Misiones">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CV - Carina Marisol Cerdan">
+    <meta property="og:description" content="Técnico Superior Preceptor | Posadas, Misiones">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="CV - Carina Marisol Cerdan">
+    <meta property="twitter:description" content="Técnico Superior Preceptor | Posadas, Misiones">
+    
+    <title>CV - Carina Marisol Cerdan</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #3b82f6;
+            --accent-color: #60a5fa;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --border-color: #e5e7eb;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            box-shadow: var(--shadow-lg);
+            border-radius: 12px;
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .title {
+            font-size: 1.25rem;
+            font-weight: 400;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-2px);
+            opacity: 0.8;
+        }
+
+        .icon {
+            font-size: 1.2rem;
+        }
+
+        /* Main Content */
+        main {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            width: 6px;
+            height: 24px;
+            background: var(--secondary-color);
+            border-radius: 3px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        /* About */
+        .about-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        /* Experience & Education */
+        .timeline-item {
+            padding-left: 30px;
+            position: relative;
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-left: 2px solid var(--border-color);
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-left: none;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--secondary-color);
+            border: 2px solid var(--bg-white);
+            box-shadow: 0 0 0 2px var(--secondary-color);
+        }
+
+        .timeline-date {
+            display: inline-block;
+            background: var(--bg-light);
+            color: var(--secondary-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .timeline-content p {
+            color: var(--text-light);
+            margin-top: 8px;
+            line-height: 1.6;
+        }
+
+        .timeline-content ul {
+            margin-top: 8px;
+            padding-left: 20px;
+        }
+
+        .timeline-content li {
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .skill-item {
+            background: var(--bg-light);
+            padding: 16px 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .skill-item:hover {
+            transform: translateX(4px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Languages */
+        .languages-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 16px;
+        }
+
+        .language-item {
+            background: var(--bg-light);
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+
+        .language-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow);
+        }
+
+        .language-name {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .language-level {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-light);
+            padding: 24px 40px;
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 40px 24px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .title {
+                font-size: 1.1rem;
+            }
+
+            main {
+                padding: 24px;
+            }
+
+            footer {
+                padding: 20px 24px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 16px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+
+            header {
+                background: var(--primary-color);
+                padding: 30px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            section {
+                page-break-inside: avoid;
+                margin-bottom: 24px;
+            }
+
+            .contact-item {
+                color: white;
+            }
+
+            footer {
+                page-break-after: avoid;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+
+            .skill-item:hover,
+            .contact-item:hover,
+            .language-item:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Carina Marisol Cerdan</h1>
+            <p class="title">Técnico Superior Preceptor</p>
+            
+            <div class="contact-info">
+                <a href="mailto:cerdancarina@gmail.com" class="contact-item">
+                    <span class="icon">📧</span>
+                    <span>cerdancarina@gmail.com</span>
+                </a>
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <span>Posadas, Misiones</span>
+                </div>
+                <a href="https://github.com/caricerdan" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <span class="icon">💻</span>
+                    <span>github.com/caricerdan</span>
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>Sobre Mí</h2>
+                <p class="about-text">
+                    Estudiante con habilidades en comunicación, manejo de equipos y preparado para ambientes de alta presión.
+                </p>
+            </section>
+
+            <section id="experience">
+                <h2>Experiencia Laboral</h2>
+                <div class="timeline-item">
+                    <span class="timeline-date">Presente</span>
+                    <div class="timeline-content">
+                        <h3>Empleada de Comercio</h3>
+                        <p>Posadas, Argentina</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education">
+                <h2>Educación</h2>
+                
+                <div class="timeline-item">
+                    <span class="timeline-date">En Curso 2025</span>
+                    <div class="timeline-content">
+                        <h3>Técnico Superior Preceptor</h3>
+                        <p>Instituto Fundación Alfa</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2014 - 2019</span>
+                    <div class="timeline-content">
+                        <h3>Bachiller con orientación en Economía y Gestión de las Organizaciones</h3>
+                        <p>Bachillerato Orientado Provincial Nº21, Garupa, Misiones</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2>Habilidades Técnicas</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">📊 Análisis de Datos</div>
+                    <div class="skill-item">💼 Ofimática</div>
+                    <div class="skill-item">🗣️ Comunicación</div>
+                    <div class="skill-item">👥 Manejo de Equipos</div>
+                </div>
+            </section>
+
+            <section id="languages">
+                <h2>Idiomas</h2>
+                <div class="languages-list">
+                    <div class="language-item">
+                        <div class="language-name">🇦🇷 Español</div>
+                        <div class="language-level">Nativo</div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">🇬🇧 Inglés</div>
+                        <div class="language-level">Básico</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 Carina Marisol Cerdan. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
